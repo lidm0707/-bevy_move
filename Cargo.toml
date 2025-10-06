@@ -1,0 +1,9 @@
+[package]
+name = "bevy_move"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy = "0.16" # make sure this is the latest version
+bevy_rapier2d = "0.31.0"
+bevy_spritesheet_animation = "3.2.0"
